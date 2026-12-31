@@ -1,0 +1,8 @@
+2026-10-23 03:01:33 | INFO | - | Sans admin : détection OK, mais blocage pare-feu indisponible (relance en admin).
+2026-10-23 03:01:33 | INFO | - | Défense activée. Apprentissage de la ligne de base ARP...
+2026-10-23 03:01:33 | INFO | - | Honeypots armés sur 7 ports leurre : toute connexion y est hostile.
+2026-10-23 03:01:41 | INFO | - | Ligne de base ARP enregistrée (13 entrées).
+2026-11-01 16:02:25 | INFO | - | Sans admin : détection OK, mais blocage pare-feu indisponible (relance en admin).
+2026-11-01 16:02:25 | INFO | - | Défense activée. Apprentissage de la ligne de base ARP...
+2026-11-01 16:02:25 | INFO | - | Honeypots armés sur 7 ports leurre : toute connexion y est hostile.
+2026-11-01 16:02:33 | INFO | - | Ligne de base ARP enregistrée (13 entrées).

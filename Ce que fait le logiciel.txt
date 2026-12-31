@@ -1,0 +1,15 @@
+Ce que fait le logiciel :
+
+
+
+Onglet	Ce qu'il lit sur le port RJ45
+Cartes réseau	Toutes les interfaces : adresse MAC, IPv4/IPv6, état actif/inactif, vitesse de liaison (ex : 1000 Mbps)
+Trafic en direct	Octets/paquets envoyés et reçus en temps réel + débit montant/descendant + graphique
+Connexions actives	Toutes les connexions TCP/UDP de la machine avec le processus qui les a ouvertes
+Capture de paquets	Les paquets qui passent réellement par le port (IP, TCP, UDP, ARP) — comme un mini Wiresh
+Points importants :
+
+Lance-le en administrateur pour
+À utiliser uniquement sur ton propre PC et ton propre réseau — capt
+Ça marche aussi si ta mère te prête son PC pour vérifier si sa carte Ethernet est bien reconnue : l'onglet "Cartes réseau" te dira immédiatement si l'adaptateur Realtek est actif avec une adresse IP, ou absent (→ pilote manquant).
+Si ton but initial était juste de diagnostiquer pourquoi ta mère n'a pas de réseau, l'onglet
